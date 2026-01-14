@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "type": "rss",
+      "enabled": true
+    },
+    {
+      "name": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "type": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Every.to",
+      "url": "https://every.to/feed.xml",
+      "type": "rss",
+      "enabled": true
+    },
+    {
+      "name": "The Batch (Andrew Ng)",
+      "url": "https://www.deeplearning.ai/the-batch/feed/",
+      "type": "rss",
+      "enabled": true
+    }
+  ],
+  "settings": {
+    "days_to_fetch": 7,
+    "max_articles_per_source": 10,
+    "output_file": "output/fetched_articles.json"
+  }
+}
